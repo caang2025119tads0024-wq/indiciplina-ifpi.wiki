@@ -7,17 +7,12 @@ O projeto consiste em um sistema desenvolvido para auxiliar no processo de regis
 
 ## 2.1 Instrução do Problema
 
-| | |
-
+|Aspecto |Descrição |
 |---|---|
-
 | **O problema é** | O problema é como digitalizar o o processo de infrações disciplinares|
-
 | **O que afeta** | o problema afeta a eficiencia de como são tratadas as  infrações. Isso afeta tanto os professores, alunos, coordenação |
-
-|O Impacto do problema é o que "prejuízos" causa. |
-
-| **Uma solução seria** | Descreva a sua solução |
+|O Impacto do problema é |O principal impacto é a demora para fazer o resgistro das ações diciplinares, já seu prejuizo é que causa uma perda de tempo de para o professor já para a coordenação ocupa muito tempo |
+| **Uma solução seria** | Uma solução seria um sistema que  |
 
 ## 2.2 Problemas a serem Resolvidos
 
@@ -46,4 +41,6 @@ O projeto consiste em um sistema desenvolvido para auxiliar no processo de regis
 ## 6.2 Restrição de Segurança
 
 ## 6.3 Restrição de Metodologia (Processo e Ferramenta)
+
+# 7. Fluxo Processo
 
