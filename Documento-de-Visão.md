@@ -34,7 +34,7 @@ O projeto consiste em um sistema desenvolvido para auxiliar no processo de regis
 |Registra infrações | Registra as infrações  na plataforma digital|
 |Identificação de Infração automatica|De acordo com as infrações delimitadas na organização didatica, identica a infração e o grau de penalidades cabives |
 |Busca por historico de infrações|Busca o historico de infrações do aluno se tiver|
-|Recomendação de penalidades|Recomenda penalides ao aluno de acordo com  o historico de penalides anteriores e com  o tipo de penalides recomendado pela organização didatica|
+|Recomendação de penalidades|Recomenda penalides ao aluno de acordo com  o historico de penalides anteriores e com  o tipo de penalides previta pela organização didatica|
 |Historico completo por aluno|Historico completo relacionado as infrações por aluno|
 |Assinatura digital|As assinaturas necessarias para a infrações são feitas digitalmente|
 |Notifição do responsalve| notifição do responçaves email automaico ou messagens de chatboot via whatssap|
