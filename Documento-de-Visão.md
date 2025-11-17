@@ -33,7 +33,7 @@ O projeto consiste em um sistema desenvolvido para auxiliar no processo de regis
 # 5. Recursos do Produto (Funcionalidades)
 |Funcionalidades|Resumo|
 |---|---|
-|Registra ocorrencia | Registra as ocorrencia na plataforma digital|
+|Registra infrações | Registra as infrações  na plataforma digital|
 |Identificação de Infração automatica|De acordo com as infrações delimitadas na organização didatica, identica a infração e o grau de penalidades cabives |
 |Busca por historico de infrações|Busca o historico de infrações do aluno se tiver|
 |Recomendação de penalidades|Recomenda penalides ao aluno de acordo com  o historico de penalides anteriores e com  o tipo de penalides recomendado pela organização didatica|
