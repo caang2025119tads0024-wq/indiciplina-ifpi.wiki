@@ -27,8 +27,6 @@ O projeto consiste em um sistema desenvolvido para auxiliar no processo de regis
 ## 4.1 Perspectiva do Produto
 
 ## 4.2 Resumo dos Recursos
-|Requisitos |Descrições |
-|---|---|
 
 # 5. Recursos do Produto (Funcionalidades)
 |Funcionalidades|Resumo|
