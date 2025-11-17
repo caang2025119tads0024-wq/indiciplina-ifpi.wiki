@@ -34,13 +34,16 @@ O projeto consiste em um sistema desenvolvido para auxiliar no processo de regis
 
 # 5. Recursos do Produto (Funcionalidades)
 
-# 6. Restrições
+# 6. Caso de Uso 
 
-## 6.1 Restrições de Design
+## 6.1 Diagrama de Caso de Uso
 
-## 6.2 Restrição de Segurança
+## 6.2 Fluxo de Caso de Uso
 
-## 6.3 Restrição de Metodologia (Processo e Ferramenta)
+# 7. Restrições
 
-# 7. Fluxo Processo
+## 7.1 Restrições de Design
 
+## 7.2 Restrição de Segurança
+
+## 7.3 Restrição de Metodologia (Processo e Ferramenta)
