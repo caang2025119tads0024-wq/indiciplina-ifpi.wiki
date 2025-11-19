@@ -38,6 +38,7 @@ O projeto consiste em um sistema desenvolvido para auxiliar no processo de regis
 |Historico completo por aluno|Historico completo relacionado as infrações por aluno|
 |Assinatura digital|As assinaturas necessarias para a infrações são feitas digitalmente|
 |Notifição do responsalve| notifição do responçaves email automaico ou messagens de chatboot via whatssap|
+|Listar Infração| Visualir todas as infrações |
 
 
 # 6. Caso de Uso 
