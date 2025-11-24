@@ -44,8 +44,9 @@ O projeto consiste em um sistema desenvolvido para auxiliar no processo de regis
 # 6. Caso de Uso 
 
 ## 6.1 Diagrama de Caso de Uso
+<img width="653" height="396" alt="Diagrma_caso_uso drawio" src="https://github.com/user-attachments/assets/4c3c0031-051f-42f1-9517-255e2f071c8b" />
 
-[Diagrma_caso_uso.drawio](https://github.com/user-attachments/files/23727904/Diagrma_caso_uso.drawio)
+
 
 ## 6.2 Fluxo de Caso de Uso
 
