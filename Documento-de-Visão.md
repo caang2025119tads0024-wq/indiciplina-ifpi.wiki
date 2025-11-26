@@ -29,16 +29,19 @@ O projeto consiste em um sistema desenvolvido para auxiliar no processo de regis
 ## 4.2 Resumo dos Recursos
 
 # 5. Recursos do Produto (Funcionalidades)
+
+
 |Funcionalidades|Resumo|
 |---|---|
-|Registra infrações | Registra as infrações  na plataforma digital|
-|Identificação de Infração automatica|De acordo com as infrações delimitadas na organização didatica, identica a infração e o grau de penalidades cabives |
-|Busca por historico de infrações|Busca o historico de infrações do aluno se tiver|
-|Recomendação de penalidades|Recomenda penalides ao aluno de acordo com  o historico de penalides anteriores e com  o tipo de penalides prevista pela organização didatica|
-|Historico completo por aluno|Historico completo relacionado as infrações por aluno|
-|Assinatura digital|As assinaturas necessarias para a infrações são feitas digitalmente|
-|Notifição do responsalve| notifição do responçaves email automaico ou messagens de chatboot via whatssap|
-|Listar Infração| Visualir todas as infrações |
+|Cadastrar infrações | Registra as infrações na plataforma digital.|
+|Identificar infração|Identifique a infração e o grau de penalidades cabíveis, conforme as infrações delimitadas na organização didática. |
+|Busca por histórico de infrações|Busca o histórico de infrações do aluno, se tiver.|
+|Recomendar de penalidades|Recomenda penalidades ao aluno de acordo com o histórico de penalidades anteriores e com o tipo de penalidades previsto pela organização didática.|
+|Histórico completo por aluno|Histórico completo relacionado às infrações por aluno|
+|Assinatura digital|As assinaturas necessárias para as infrações são feitas digitalmente (tanto da diretoria de ensino como dos responsáveis).|
+|Notificar automáticamente| Notificação dos responsáveis por e-mail automático ou mensagens de chatbot via WhatsApp.|
+|Listar Infração| Visualizar todas as infrações |
+|Gerar relatório|Gera um relatório para melhor acompanhar as situações dos alunos.|
 
 
 # 6. Caso de Uso 
